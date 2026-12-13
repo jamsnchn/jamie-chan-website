@@ -421,7 +421,7 @@ const SITE_ZH_TEXT = {
       title: "靜物",
       coverAlt: "一款黑色皮革 LODRO 斜背包擱在一疊白色餐盤與一片麵包之上",
       pageCoverAlt: "一款黑色皮革 LODRO 斜背包放在一排雞蛋上，旁邊是玻璃調味瓶",
-      desc: "以靜物畫的手法呈現 LODRO 包袋，將其視為雕塑般的物件。",
+      desc: "以靜物畫的手法呈現 LODRO 的包，將其視為雕塑般的物件。",
       tags: ["藝術指導", "品牌", "調色"],
       role: "藝術指導", years: "2026 年 3 月",
       tools: ["Lightroom", "Photoshop"],
