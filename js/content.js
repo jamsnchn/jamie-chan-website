@@ -480,7 +480,7 @@ const SITE_ZH_TEXT = {
       ]
     },
     {
-      title: "LODRO 創作者合作",
+      title: "LODRO 達人營銷",
       coverAlt: "三則以 LODRO 包袋為主角的創作者 Instagram 貼文，分別來自 kunmibalogun、lookslikeaxuan 與 carlkho_",
       desc: "建立 LODRO 的網紅贈品合作計畫：逾 20 位創作者、60 則 UGC、累計互動逾 110,000 次。",
       tags: ["網紅行銷", "UGC", "Instagram"],
