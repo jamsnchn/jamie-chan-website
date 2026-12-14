@@ -526,7 +526,7 @@ function ThemeToggle() {
 function Footer() {
   return h("footer", { className: "pad" },
     h("div", { className: "foot-row" },
-      h("nav", { "aria-label": T.elsewhere }, SITE.links.map(l => h("a", { key: l.label, href: l.url }, l.label + " ↗"))),
+      h("nav", { "aria-label": T.elsewhere }, SITE.links.map(l => h("a", { key: l.label, href: l.url, target: "_blank", rel: "noopener noreferrer" }, l.label + " ↗"))),
       h(ThemeToggle),
       h("span", null, "© " + new Date().getFullYear() + " " + SITE.name))
   );
