@@ -329,6 +329,7 @@ const SITE_EN = {
   email: "chan.jameso@northeastern.edu",
   links: [
     { label: "LinkedIn", url: "https://www.linkedin.com/in/jamie-chan1/" },
+    { label: "Resume", url: "https://drive.google.com/file/d/1PjlZUO4k3hOI6iYBt9BGnhsKxvhV3ZzD/view?usp=sharing" },
     { label: "Portfolio", url: "https://acrobat.adobe.com/id/urn:aaid:sc:us:cd2ba2c3-01e0-4b57-8dd8-4853a0b31b93" }
   ]
 };
@@ -577,6 +578,6 @@ const SITE_ZH_TEXT = {
       "篩選通過 LWG 認證、無鉻鞣製的皮革廠，建立至今仍在合作的犛牛皮供應關係。"
     ] }
   ],
-  links: [{ label: "LinkedIn" }, { label: "作品集" }]
+  links: [{ label: "LinkedIn" }, { label: "簡歷" }, { label: "作品集" }]
 };
 
